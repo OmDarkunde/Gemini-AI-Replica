@@ -1,0 +1,173 @@
+.main{
+    flex: 1;
+    min-height: 100vh;
+    padding-bottom:15vh ;
+    position: relative;
+}
+
+.main .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 22px;
+    padding: 20px;
+    columns: #585858;
+}
+
+.main .nav img {
+    width: 40px;
+    border-radius: 50%;
+
+}
+
+
+.main-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.main-container .greet {
+
+    margin: 50px 0 50px 0;
+    font-size: 56px ;
+    color: #c4c7c5 ;
+    font-weight: 500;
+    padding: 20px;
+
+}
+
+.main-container .greet span {
+    background: -webkit-linear-gradient(16deg, #4b90ff, #ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+ .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)) ;
+    gap: 15px;
+    padding: 20px;
+
+}
+
+.main .card {
+    height: 200px ;
+    padding: 15px;
+    background-color:#f0f4f9 ;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.main .card img {
+    width: 35px;
+    padding: 5px;
+    position:absolute;
+    background-color: white;
+    border-radius: 20px;
+    bottom: 10px;
+    right: 10px;
+
+}
+
+.main .card p {
+    color:#585858 ;
+    font-size: 17px;
+}
+
+.main .cards  :hover {
+
+    background-color: #dfe4ea;
+
+}
+
+.main-bottom {
+    align-items: center;
+    bottom: 0;
+    width: 100%;
+    max-width: 900px;
+    padding: 0px 20px;
+    margin: auto;
+
+    position: absolute;          /* Make it stick to bottom of parent */
+    left: 50%;                   /* Start from horizontal center */
+    transform: translateX(-50%); /* Center it exactly */
+}
+
+.search-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        background-color: #f0f4f9;
+        padding: 10px 20px;
+        border-radius: 50px;
+
+
+}
+
+.search-box img {
+    width: 24px;
+    cursor: pointer;
+}
+.search-box input {
+    
+    flex :1 ;
+    background-color:transparent ;
+    border: none;
+    outline: none;
+    padding: 8px;
+    font-size: 18px;
+}
+
+.search-box div {
+    display: flex;
+    align-items: center;
+    gap :15px
+}
+
+.bottom-info {
+    font-size: 13px;
+    text-align:  center;
+    margin: 15px auto;
+    font-weight: 300;
+
+}
+
+.ai-response {
+  font-size: 1.1rem;
+  color: #fff; /* same as your default text color */
+  line-height: 1.6;
+  margin-top: 20px;
+  white-space: pre-wrap; /* preserve newlines */
+}
+
+.loading {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.response-section {
+  text-align: center;
+  padding: 20px;
+}
+.ai-response {
+    text-align: center;
+  font-size: 1.1rem;
+  color: #121212; /* same as your default text color */
+  line-height: 1.6;
+  margin-top: 20px;
+  white-space: pre-wrap; /* preserve newlines */
+}
+
+.loading {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.response-section {
+  text-align: left;
+  padding: 20px;
+ 
+}
+
